@@ -1,0 +1,23 @@
+# Archivos de WordPress que no deben ser rastreados
+/wp-admin/
+/wp-includes/
+wp-config.php
+
+# Archivos de caché y logs
+*.log
+*.tmp
+*.bak
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Plugins y temas que no sean propios
+/wp-content/plugins/*
+!/wp-content/plugins/mi-plugin-personal/
+/wp-content/themes/*
+!/wp-content/themes/mi-tema-personal/
+
+# Archivos de usuario
+/sitemap.xml
+/.htaccess
